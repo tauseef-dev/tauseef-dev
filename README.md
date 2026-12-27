@@ -1,1 +1,46 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/poster.svg"><img src="assets/light/poster.svg" width="816" alt="Tauseef Shaikh, Senior Software Engineer. Web and mobile, interface design, data and cloud. I can build AI into the product, not bolt it on afterwards."></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ai.svg"><img src="assets/light/ai.svg" width="408" alt="AI, built into the app. I can connect models to your data and your API, with a person approving what matters. Your data, retrieval, model, validation, approval, action."></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" width="408" alt="What I work with. Web: React, Next.js. Mobile: Swift, Dart. Server: Node.js, .NET, PHP. Data: SQL, EF Core. Cloud: Google Cloud. Design: Figma, Canva. Fuel: AeroPress."></picture><a href="https://gatecrasher.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/gatecrasher.svg"><img src="assets/light/gatecrasher.svg" width="272" alt="Gatecrasher: a free party word game for 3 to 20 friends. Pass one phone around, or play online. Play at gatecrasher.netlify.app."></picture></a><a href="https://aerox-dash.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/aerox-dash.svg"><img src="assets/light/aerox-dash.svg" width="272" alt="Aerox Dash: live engine data from a Yamaha Aerox 155, on a website or phone app. In beta. See aerox-dash.netlify.app."></picture></a><a href="https://github.com/tauseef-dev/Phishing-Website-detection-using-Machine-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/phalicious-shield.svg"><img src="assets/light/phalicious-shield.svg" width="272" alt="Phalicious Shield: a Chrome extension that checks 16 signals on every page and flags phishing. See it on GitHub."></picture></a><a href="https://tauseef-dev.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/website.svg"><img src="assets/light/website.svg" width="272" alt="Website: tauseef-dev.netlify.app"></picture></a><a href="https://www.linkedin.com/in/tauseef-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/linkedin.svg"><img src="assets/light/linkedin.svg" width="272" alt="LinkedIn: in/tauseef-dev"></picture></a><a href="https://twitter.com/Tauseef_Dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/x.svg"><img src="assets/light/x.svg" width="272" alt="X: @Tauseef_Dev"></picture></a></p>
+```diff
++
++ ▀██▀ ▄▀▀▄ █  █ ▄▀▀▀ █▀▀▀ █▀▀▀ █▀▀▀
++  ██  █▄▄█ █  █  ▀▀▄ █▀▀  █▀▀  █▀▀
++  ██  █  █ ▀▄▄▀ ▄▄▄▀ █▄▄▄ █▄▄▄ █
++
++ ▄▀▀▀ █  █ ▄▀▀▄ ▀█▀ █ ▄▀ █  █
++  ▀▀▄ █▀▀█ █▄▄█  █  ██   █▀▀█
++ ▄▄▄▀ █  █ █  █ ▄█▄ █ ▀▄ █  █
++
+```
+
+# Senior Software Engineer
+
+**Web and mobile. Interface design. Data and cloud.** I can build AI into the product, not bolt it on afterwards.
+
+```js
+const tauseef = {
+  name:   "Tauseef Shaikh",
+  web:    ["React", "Next.js"],
+  mobile: ["Swift", "Dart"],
+  server: ["Node.js", ".NET", "PHP"],
+  data:   ["SQL", "EF Core"],
+  cloud:  ["Google Cloud"],
+  design: ["Figma", "Canva"],
+  fuel:   "AeroPress",
+};
+```
+
+## AI, built into the app
+
+I can connect models to your data and your API, with a person approving what matters.
+
+`Your data` → `Retrieval` → **`Model`** → `Validation` → `Approval` → `Action`
+
+## Projects
+
+| | |
+| :--- | :--- |
+| **[Gatecrasher](https://gatecrasher.netlify.app)** | A free party word game for 3 to 20 friends. Pass one phone around, or play online.<br>`JavaScript` `Netlify Functions` |
+| **[Aerox Dash](https://aerox-dash.netlify.app)** | Live engine data from a Yamaha Aerox 155, on a website or phone app. In beta.<br>`ESP32` `C++` `Kotlin` |
+| **[Phalicious Shield](https://github.com/tauseef-dev/Phishing-Website-detection-using-Machine-Learning)** | A Chrome extension that checks 16 signals on every page and flags phishing.<br>`JavaScript` `Python` `SVM` |
+
+## Get in touch
+
+**[Website](https://tauseef-dev.netlify.app/)** · **[LinkedIn](https://www.linkedin.com/in/tauseef-dev/)** · **[X](https://twitter.com/Tauseef_Dev)**
