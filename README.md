@@ -6,15 +6,15 @@ I'm a software engineer and UI/UX designer. I build web apps, mobile apps and th
 
 **[Phalicious Shield](https://github.com/tauseef-dev/Phishing-Website-detection-using-Machine-Learning)**<br />
 A Chrome extension that checks each page you open for signs of phishing and warns you. Built with a teammate as a third-year engineering project ([about the project](https://phalicious-shield-aboutus.netlify.app/)).<br />
-<sub>JavaScript, Python, SVM model</sub>
+_JavaScript, Python, SVM model_
 
 **[Reactivities](https://github.com/tauseef-dev/Reactivities)**<br />
 A learning project: a web API with accounts, activities, photo uploads and followers.<br />
-<sub>C#, ASP.NET Core, Entity Framework</sub>
+_C#, ASP.NET Core, Entity Framework_
 
 **[Hospital Management](https://github.com/tauseef-dev/HOSPITAL-MANAGEMENT)**<br />
 A command-line program that queues hospital patients by how serious their condition is.<br />
-<sub>C, priority queues</sub>
+_C, priority queues_
 
 ## What I work with
 
